@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2","qrcode":"^1.5.4"},"description":"TableQR — Restaurant QR menu, table ordering, kitchen screen and owner dashboard. By Murtaza Ali.","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"tableqr-restaurant-system","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
