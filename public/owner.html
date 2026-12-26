@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ur"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TableQR — Owner Dashboard</title>
+<link rel="stylesheet" href="/css/style.css"></head>
+<body>
+<header class="top"><div class="in">
+<div class="logo">Table<span>QR</span> Owner</div>
+<a href="/qr-print" class="badge" style="text-decoration:none">QR Codes Print</a>
+</div></header>
+
+<div class="wrap wide">
+<div id="loginBox" class="card" style="max-width:420px;margin:60px auto">
+<h2>Owner Login</h2>
+<p class="muted" style="margin:8px 0">Dashboard dekhne ke liye password likhein.</p>
+<input type="password" id="password" placeholder="Password" onkeydown="if(event.key==='Enter')login()">
+<button class="btn" onclick="login()">Login</button>
+<p class="muted" style="margin-top:10px;font-size:14px">Pehli dafa default password: admin123 (install ke baad badal lein)</p>
+</div>
+
+<div id="dash" style="display:none">
+<div class="tabs">
+<button class="on" data-tab="home" onclick="showTab('home',this)">Dashboard</button>
+<button data-tab="menu" onclick="showTab('menu',this)">Menu & Prices</button>
+<button data-tab="orders" onclick="showTab('orders',this)">Orders</button>
+<button data-tab="settings" onclick="showTab('settings',this)">Settings</button>
+</div>
+
+<section id="tab-home">
+<div class="stats" id="stats"></div>
+<div class="grid">
+<div class="card"><h3>Popular Items (aaj)</h3><div id="popular"></div></div>
+<div class="card"><h3>Busy Tables</h3><div id="busy"></div>
+<h3 style="margin-top:18px">Recent Reviews</h3><div id="reviews"></div></div>
+</div>
+</section>
+
+<section id="tab-menu" style="display:none">
+<div class="card" style="margin-bottom:16px"><h3>Naya Item Add Karein</h3>
+<div style="display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px">
+<input id="newName" placeholder="Item ka naam">
+<input id="newCat" placeholder="Category (Mains)">
+<input id="newPrice" type="number" placeholder="Price Rs">
+</div>
+<input id="newDesc" placeholder="Chhoti si description (optional)">
+<button class="btn" onclick="addItem()">Item Add Karein</button></div>
+<div class="card"><table><thead><tr><th>Item</th><th>Category</th><th>Price</th><th>Available</th><th></th></tr></thead>
+<tbody id="menuRows"></tbody></table></div>
+</section>
+
+<section id="tab-orders" style="display:none">
+<div class="card"><table><thead><tr><th>Time</th><th>Table</th><th>Items</th><th>Total</th><th>Payment</th><th>Status</th><th></th></tr></thead>
+<tbody id="orderRows"></tbody></table></div>
+</section>
+
+<section id="tab-settings" style="display:none">
+<div class="card" style="max-width:560px"><h3>Restaurant Settings</h3>
+<label class="fl">Restaurant ka naam</label><input id="setName">
+<label class="fl">Tagline</label><input id="setTagline">
+<label class="fl">WiFi naam</label><input id="setWifiName">
+<label class="fl">WiFi password</label><input id="setWifiPass">
+<label class="fl">Tax %</label><input id="setTax" type="number">
+<label class="fl">Tables ki tadaad</label><input id="setTables" type="number">
+<button class="btn" onclick="saveSettings()">Save Karein</button>
+<p class="muted" style="margin-top:12px">Tables badalne ke baad <a href="/qr-print">QR print page</a> se naye QR print kar lein.</p>
+</div>
+</section>
+</div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="/js/owner.js"></script>
+</body></html>

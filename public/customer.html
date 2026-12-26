@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ur"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TableQR — Menu & Order</title>
+<link rel="stylesheet" href="/css/style.css"></head>
+<body>
+<header class="top"><div class="in">
+<div class="logo">Table<span>QR</span></div>
+<div class="badge" id="tableBadge">Table —</div>
+</div></header>
+
+<div class="wrap">
+<section class="hero">
+<h1 id="restName">Restaurant</h1>
+<p id="tagline">Menu dekhein, order karein — waiter ka intezar khatam.</p>
+</section>
+
+<div class="actions">
+<button class="bigbtn" onclick="callWaiter()">Waiter Bulayein<small>Ek tap par waiter table par</small></button>
+<button class="bigbtn" onclick="showWifi()">WiFi Password<small>Free WiFi, tap karke dekhein</small></button>
+</div>
+
+<div class="cats" id="cats"></div>
+<div id="menu"></div>
+<div class="empty" id="menuEmpty" style="display:none">Menu load ho raha hai…</div>
+</div>
+
+<div class="cartbar"><div class="in">
+<div class="total"><div class="muted" id="cartCount">Cart khaali hai</div><b id="cartTotal">Rs 0</b></div>
+<button class="cta" id="orderBtn" disabled onclick="openSheet()">Order Karein</button>
+</div></div>
+
+<div class="sheet" id="sheet"><div class="box">
+<h2>Aap ka Order — <span id="sheetTable"></span></h2>
+<div id="billLines"></div>
+<div class="row"><span>Subtotal</span><b id="subTotal"></b></div>
+<div class="row"><span id="taxLabel">Tax</span><b id="taxAmt"></b></div>
+<div class="row" style="font-size:19px"><span>Total</span><b class="gold" id="grandTotal"></b></div>
+<h3 style="margin-top:18px">Payment kaise karenge?</h3>
+<div class="pay">
+<label><input type="radio" name="pay" value="online" style="width:auto"> Online payment (card / JazzCash / EasyPaisa)</label>
+<label><input type="radio" name="pay" value="cash-table" checked style="width:auto"> Cash table par</label>
+<label><input type="radio" name="pay" value="counter" style="width:auto"> Counter par payment</label>
+</div>
+<label class="fl">Naam (optional)</label><input id="custName" placeholder="Aap ka naam">
+<label class="fl">Note (optional)</label><input id="custNote" placeholder="Masalan: kam mirchi">
+<button class="btn" onclick="placeOrder()">Order Bhej Dein — Kitchen ko jayega</button>
+<button class="btn ghost" onclick="closeSheet()">Wapas Menu</button>
+</div></div>
+
+<div class="sheet" id="statusSheet"><div class="box">
+<h2>Order mil gaya!</h2>
+<p class="muted" id="statusText">Kitchen ko order bhej diya hai.</p>
+<div class="steps" id="steps">
+<div class="step" data-s="new"><div class="dot">1</div>Order mila</div>
+<div class="step" data-s="preparing"><div class="dot">2</div>Ban raha hai</div>
+<div class="step" data-s="ready"><div class="dot">3</div>Tayyar</div>
+<div class="step" data-s="served"><div class="dot">4</div>Table par</div>
+</div>
+<div id="reviewBox" style="display:none;text-align:center">
+<h3>Khana kaisa laga?</h3>
+<div class="stars" id="stars"></div>
+<input id="reviewComment" placeholder="Apni raaye likhein (optional)">
+<button class="btn" onclick="sendReview()">Review Bhej Dein</button>
+</div>
+<button class="btn ghost" onclick="document.getElementById('statusSheet').classList.remove('open')">Band Karein</button>
+</div></div>
+
+<div class="toast" id="toast"></div>
+<script src="/js/customer.js"></script>
+</body></html>
