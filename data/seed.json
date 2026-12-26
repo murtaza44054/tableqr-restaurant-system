@@ -1,0 +1,182 @@
+{
+  "settings": {
+    "restaurantName": "Royal Darbar Restaurant",
+    "tagline": "Table par QR, order seedha kitchen",
+    "wifiName": "RoyalDarbar-Guest",
+    "wifiPassword": "darbar123",
+    "currency": "Rs",
+    "taxPercent": 5,
+    "phone": ""
+  },
+  "menu": [
+    {
+      "id": "m1",
+      "name": "Chicken Pakora",
+      "category": "Starters",
+      "price": 450,
+      "description": "Crispy fried chicken bites, mint chutney",
+      "available": true
+    },
+    {
+      "id": "m2",
+      "name": "Seekh Kebab (4 pc)",
+      "category": "Starters",
+      "price": 650,
+      "description": "Beef seekh kebab, charcoal grilled",
+      "available": true
+    },
+    {
+      "id": "m3",
+      "name": "Chicken Wings",
+      "category": "Starters",
+      "price": 550,
+      "description": "Spicy wings, garlic sauce",
+      "available": true
+    },
+    {
+      "id": "m4",
+      "name": "Chicken Karahi (Half)",
+      "category": "Mains",
+      "price": 1450,
+      "description": "Desi ghee karahi, ginger & green chilli",
+      "available": true
+    },
+    {
+      "id": "m5",
+      "name": "Chicken Biryani",
+      "category": "Mains",
+      "price": 380,
+      "description": "Sindhi biryani, raita & salad",
+      "available": true
+    },
+    {
+      "id": "m6",
+      "name": "Beef Nihari",
+      "category": "Mains",
+      "price": 850,
+      "description": "Slow-cooked nihari, naan ke saath best",
+      "available": true
+    },
+    {
+      "id": "m7",
+      "name": "Daal Fry",
+      "category": "Mains",
+      "price": 350,
+      "description": "Tarka daal, fresh coriander",
+      "available": true
+    },
+    {
+      "id": "m8",
+      "name": "Chicken Handi",
+      "category": "Mains",
+      "price": 1250,
+      "description": "Creamy handi, boneless chicken",
+      "available": true
+    },
+    {
+      "id": "m9",
+      "name": "Chicken Tikka",
+      "category": "BBQ",
+      "price": 420,
+      "description": "Charcoal tikka, imli chutney",
+      "available": true
+    },
+    {
+      "id": "m10",
+      "name": "Malai Boti",
+      "category": "BBQ",
+      "price": 780,
+      "description": "Creamy malai boti, 8 pieces",
+      "available": true
+    },
+    {
+      "id": "m11",
+      "name": "BBQ Platter",
+      "category": "BBQ",
+      "price": 2490,
+      "description": "Family platter, 4 logon ke liye",
+      "available": true
+    },
+    {
+      "id": "m12",
+      "name": "Mint Margarita",
+      "category": "Drinks",
+      "price": 250,
+      "description": "Fresh mint & lemon soda",
+      "available": true
+    },
+    {
+      "id": "m13",
+      "name": "Sweet Lassi",
+      "category": "Drinks",
+      "price": 200,
+      "description": "Thandi meethi lassi",
+      "available": true
+    },
+    {
+      "id": "m14",
+      "name": "Cold Drink 345ml",
+      "category": "Drinks",
+      "price": 120,
+      "description": "Chilled soft drink",
+      "available": true
+    },
+    {
+      "id": "m15",
+      "name": "Kulfa Falooda",
+      "category": "Desserts",
+      "price": 350,
+      "description": "Traditional kulfa falooda",
+      "available": true
+    },
+    {
+      "id": "m16",
+      "name": "Gulab Jamun (4 pc)",
+      "category": "Desserts",
+      "price": 280,
+      "description": "Garam gulab jamun",
+      "available": true
+    }
+  ],
+  "tables": [
+    {
+      "number": 1
+    },
+    {
+      "number": 2
+    },
+    {
+      "number": 3
+    },
+    {
+      "number": 4
+    },
+    {
+      "number": 5
+    },
+    {
+      "number": 6
+    },
+    {
+      "number": 7
+    },
+    {
+      "number": 8
+    },
+    {
+      "number": 9
+    },
+    {
+      "number": 10
+    },
+    {
+      "number": 11
+    },
+    {
+      "number": 12
+    }
+  ],
+  "orders": [],
+  "waiterCalls": [],
+  "reviews": []
+}
